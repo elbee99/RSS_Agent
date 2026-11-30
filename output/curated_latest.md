@@ -1,41 +1,47 @@
 ---
-title: "Battery literature digest — week of 23 November 2026"
+title: "Battery literature digest — week of 30 November 2026"
 ---
 
-*6 papers selected from 1018 scanned. Scores out of 10; click a title to open the paper.*
+*7 papers selected from 906 scanned. Scores out of 10; click a title to open the paper.*
 
-## 1. [Four-dimensional X-ray nano-holotomography reveals multiscale chemomechanics in composite graphite–silicon battery electrodes](https://www.nature.com/articles/s41565-026-02327-6)
+## 1. [Stress‐Modulated Ionic Transport Limits Composite Cathode Kinetics in Solid‐State Batteries](https://onlinelibrary.wiley.com/doi/10.1002/anie.4734767?af=R)
 
-**9/10** · *Nature Nanotechnology* · operando 4D X-ray nano-holotomography
+**8/10** · *Angewandte Chemie International Edition* · operando depth-resolved diffraction + microstructure-resolved modelling
 
-Particle-resolved time-lapse nano-holotomography on composite graphite–silicon electrodes links local ionic transport pathways to electrochemical activity and reversibility. This gives multiscale chemomechanical heterogeneity (particle-to-particle, network-level) in a commercially relevant composite. Only the abstract teaser was available, so quantitative details are unverified.
+Operando depth-resolved diffraction on thick ASSB composite cathodes shows reaction fronts reversing direction between charge and discharge. This is attributed to a switch between electronic (particle breathing, delamination) and ionic limitation, with ionic limitation coming from stress-suppressed transport in the SE. A contact-mechanics model predicts more than 10x suppression at small interparticle spacing.
 
-## 2. [Tracking local chemomechanics in graphite–silicon composite electrodes](https://www.nature.com/articles/s41565-026-02328-5)
+## 2. [Operando Pressure Monitoring, EIS, and X‐Ray Imaging of Solid‐State Sodium‐Sulfur Batteries — Insights into Chemo‐Mechanical Degradation Mechanisms](https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71844?af=R)
 
-**8/10** · *Nature Nanotechnology* · operando 4D imaging (likely X-ray tomography)
+**7/10** · *Advanced Energy Materials* · operando X-ray imaging + stack pressure monitoring + EIS
 
-Operando 4D imaging of graphite–silicon composite electrodes links local ionic pathways to particle-level activity and chemomechanics. This addresses spatial heterogeneity in a commercially relevant blend. The abstract is brief, so the quantitative findings and exact modality can't be checked.
+Multi-modal operando platform correlates stack pressure, impedance and X-ray imaging over 50 cycles in solid-state Na\|\|S cells. It links localized electrochemical activity and Na plating-like dendrite growth in Na3PS4 to poor interfacial stability and low conductivity, and shows that chloride in the multiphase electrolyte suppresses this.
 
-## 3. [Stage‐Specific Pressure Programming Decouples Low‐Pressure Sulfur Reduction From High‐Pressure Interfacial Reconstruction in All‐Solid‐State Lithium–Sulfur Batteries](https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75779?af=R)
+## 3. [Localization of micron-scale lithium polysulfide-rich phases causes anode heterogeneity in lean-electrolyte lithium–sulfur batteries](https://www.cell.com/joule/fulltext/S2542-4351(26%2900431-9?rss=yes)
 
-**6/10** · *Advanced Materials* · state-resolved VSANS, operando pressure/electrochemistry
+**7/10** · *Joule* · spatially resolved electrolyte phase mapping (likely micro-spectroscopy/imaging) in lean-electrolyte Li–S cells
 
-Shows that stack pressure acts stage-specifically in all-solid-state Li–S cells. Low-pressure cycling fills pores and accumulates inactive LiXS. State-resolved VSANS finds a \~5 nm feature that persists after 1 MPa discharge and disappears on high-pressure charge. This led to a 1 MPa discharge / 180 MPa charge protocol with 98.8% retention over 100 cycles. Mechanistic evidence is partly indirect.
+Identifies micron-scale, salt-anion-deficient polysulfide-rich liquid phases in lean-electrolyte Li–S cells as the origin of heterogeneous interphase formation and uneven Li deposition. LiI fragments these phases and improves anode uniformity. Spatial electrolyte heterogeneity is a new angle, but the abstract doesn't name the imaging method, and the LiI additive is a modest fix.
 
-## 4. [Transition-Metal-Mediated Discharge Intermediates Set Anionic-Redox Potentials and Voltage Hysteresis in Li-Rich Cathodes](https://doi.org/10.1021/jacs.6c17652)
+## 4. [Four-Dimensional Scanning Transmission Electron Microscopy Nanoscale Phase Mapping of the Lithium-Metal Surface Passivation Layer](https://doi.org/10.1021/acsnano.6c11761)
 
-**6/10** · *Journal of the American Chemical Society* · electrochemical relaxation analysis + synchrotron XAS/RIXS
+**7/10** · *ACS Nano* · 4D-STEM (cryo) with unsupervised ML clustering and automated Bragg analysis
 
-Claims first experimental evidence of a metastable Ni(2-δ)+/(O–O)n− discharge intermediate (MLCT) in a DRX Li2Ni0.33Ta0.66O3, showing relaxation of this intermediate drives voltage hysteresis. Ru substitution then shifts O–O reduction potential upward. The mechanism is interesting, but the evidence is bulk spectroscopy, not spatially resolved.
+A low-dose 4D-STEM workflow that uses dimensionality reduction and real-space clustering to raise signal-to-noise. Automated Bragg indexing then maps crystalline phases across large fields of view on beam-sensitive Li-metal filaments. The passivation layer is found to be mainly Li2O and LiOH. The method is useful, but it is ex situ and the chemical findings are modest.
 
-## 5. [Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries](https://www.nature.com/articles/s41560-026-02172-w)
+## 5. [Crystallography‐Dependent Plating/Stripping Kinetics and Interfacial Morphologies in Zn Metal Anodes](https://onlinelibrary.wiley.com/doi/10.1002/anie.1058773?af=R)
 
-**6/10** · *Nature Energy* · patterned Li/ceramic electrolyte interface; electrochemical stripping tests
+**7/10** · *Angewandte Chemie International Edition* · SECCM with fast-scan cyclic voltammetry on single-crystal facets
 
-A geometric "egg-box" contoured Li/ceramic interface raises the critical discharge current density for void formation by about 10x. It also supports EV-like discharge profiles without polarization. This addresses a key failure mode in Li-metal solid-state batteries. The abstract doesn't say whether the mechanism was confirmed by direct imaging or by modelling.
+Facet-resolved SECCM/FSCV gives local exchange current densities on Zn single crystals, ordering j0(100) \> j0(101) \> j0(002). Dissolution footprints and deposit geometries follow the substrate facet. The slowest-kinetics close-packed (002) facet cycles longest, showing a kinetics–stability trade-off.
 
-## 6. [Operando Fiber-Optic Sensing of Lithium Status in Commercial Format Pouch Cells](https://www.sciencedirect.com/science/article/pii/S240582972600810X?dgcid=rss_sd_all)
+## 6. [Liquid Metal Interlayers Enable Zero-Pressure Sulfide Solid Electrolyte Lithium Batteries](https://doi.org/10.1021/acsenergylett.6c02793)
 
-**6/10** · *Energy Storage Materials* · operando fiber-optic sensing (optical fiber sensors in pouch cells)
+**7/10** · *ACS Energy Letters* · in situ X-ray computed tomography
 
-The abstract is missing, so this judgement rests on the title and the author group. It appears to use operando fiber-optic sensing to track lithium status in commercial-format pouch cells. That would be a transferable operando method from the Tarascon group. It is probably not spatially resolved imaging, and the actual findings can't be assessed.
+A liquid NaK interlayer reconfigures during Li plating/stripping to keep contact with sulfide SSE at zero stack pressure, as seen by in situ X-ray CT. Li dissolved in NaK gives a transport path that strips Li from a remote reservoir. Full cells ran 600 cycles at \>2 mAh cm-2.
+
+## 7. [Fast‐Discharge‐Induced Non‐Equilibrium Phase Transition in Ni‐Rich Layered Oxide Cathode at High Voltage](https://onlinelibrary.wiley.com/doi/10.1002/anie.4834219?af=R)
+
+**6/10** · *Angewandte Chemie International Edition* · high time-resolved operando 2D XRD
+
+Fast-discharge (≥4C) at 4.5→4.0 V drives a non-equilibrium H3→H2 phase separation in NCM83, causing lattice displacement and strain that (per theory) lower Ni migration barriers and promote bulk rock-salt formation. A brief low-rate discharge step at high voltage improves 1000-cycle retention by 29%. The mechanism is bulk-averaged and partly theory-supported.
