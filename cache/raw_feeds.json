@@ -4884,5 +4884,138 @@
     "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.7841982?af=R",
     "content": "A sequential oxidation strategy is developed to synthesize a bullvalene cyclic anhydride, which serves as a versatile precursor to bullvalene dicarboxylate derivatives. While the bis\u2010ester derivatives exhibit the expected fluxional behavior of bullvalene, restricted fluxionality is observed for bullvalene bis\u2010amides due to intramolecular hydrogen\u2010bonding.\n\n\n\n\n\n\n\n\nABSTRACT\nBullvalene has maintained continual interest from the physical organic community for over six decades. Despite many synthetic advances, carboxylic acid derivatives of bullvalene remain nearly absent in the literature. Herein, a robust synthesis of a bullvalene cyclic anhydride is reported that provides direct access to ester and amide derivatives. Using a sequential ring\u2010opening/coupling sequence, heterodifunctional or homodifunctional bullvalenes are prepared in high yields in a single operation. Bullvalenes containing two secondary amides are found to possess restricted fluxionality due to an unanticipated 8\u2010membered intramolecular hydrogen bond, which is confirmed through NMR spectroscopy, IR spectroscopy and x\u2010ray crystallography. This methodology expands access to bullvalene derivatives and introduces new avenues to control positional isomerism in fluxional structures.",
     "journal": "Wiley: Angewandte Chemie International Edition: Table of Contents"
+  },
+  {
+    "id": "45d477536e2cef53",
+    "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+    "link": "https://www.nature.com/articles/s41467-026-80460-5",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80460-5\">doi:10.1038/s41467-026-80460-5</a></p>Accurate prediction of molecular electronic response properties remains computationally demanding. MACE-MDP enables fast and accurate prediction of dipole moments and polarizabilities of organic molecules for IR and Raman spectroscopy.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "997e4dad9ec0d9d9",
+    "title": "Cryo-EM structure of native heterotetrameric vitellogenin from <i>Bombyx mori</i> reveals a glycosylated, cargo-loaded nanocage",
+    "link": "https://www.nature.com/articles/s41467-026-79585-4",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79585-4\">doi:10.1038/s41467-026-79585-4</a></p>The cryo-EM structure of silkworm vitellogenin reveals a sugar-coated biological nanocage that carries lipids to developing eggs. The attached sugars stabilize the cage, control its shape and help prevent cargo leakage.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "1349470ab55ab4c2",
+    "title": "Catalytic <i>Z</i>-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
+    "link": "https://www.nature.com/articles/s41467-026-80847-4",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80847-4\">doi:10.1038/s41467-026-80847-4</a></p>The selective semi-hydrogenation of alkynes remains challenging owing to difficulties in controlling stereoselectivity and suppressing side reactions. Here, the authors report a scandium phosphinite catalyst enabling Z-selective alkene synthesis and stereodefined diene formation through a cooperative mechanism involving hydrogen activation and concerted hydride\u2013proton transfer.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "e1e19a1728bdc402",
+    "title": "AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale",
+    "link": "https://www.nature.com/articles/s41467-026-80748-6",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80748-6\">doi:10.1038/s41467-026-80748-6</a></p>Systems for screening allergic persons help to define allergen specificity. Here the authors present AllerMap a platform that isolates IgE and then screens the IgE against a phage displayed random peptide library and shows sequence patterns across allergic persons and proposes potential candidate antigens.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "5736b7cc81a166df",
+    "title": "Polymeric electron donor-acceptor complex-catalysis",
+    "link": "https://www.nature.com/articles/s41467-026-80604-7",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80604-7\">doi:10.1038/s41467-026-80604-7</a></p>Electron donor\u2013acceptor complexes offer a photocatalyst-free route to radical chemistry but are often limited by weak substrate dependent interactions. Here, the authors report a polymer-based EDA catalyst that enables visible light aromatic nitration with broad functional-group tolerance and late-stage functionalization.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "2e311858c56649c7",
+    "title": "Caloric restriction extends reproductive lifespan through DUB-associated proteome remodeling in oocytes",
+    "link": "https://www.nature.com/articles/s41467-026-80807-y",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80807-y\">doi:10.1038/s41467-026-80807-y</a></p>Caloric restriction extends reproductive lifespan in aged female mice by preserving oocyte quality. Multiomics shows proteostatic remodeling driven by deubiquitinating enzymes, shifting oocytes to a more youthful state. USP42 overexpression partially mimics these benefits.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "8a91ee63953a7d04",
+    "title": "Human EXO1 facilitates APE2-mediated processing of single-strand breaks at genome-embedded ribonucleotides",
+    "link": "https://www.nature.com/articles/s41467-026-80546-0",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80546-0\">doi:10.1038/s41467-026-80546-0</a></p>TOP1 cleavage at genome-embedded ribonucleotides generates single-strand DNA breaks with blocked ends, which are a source of mutagenesis and genome instability. Here, the authors report a role for EXO1 in repairing such breaks, through generation of gaps that promote end processing by APE2.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "e693e96d5b75b356",
+    "title": "RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink",
+    "link": "https://www.nature.com/articles/s41467-026-80697-0",
+    "content": "<p>Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80697-0\">doi:10.1038/s41467-026-80697-0</a></p>Using AI-based protein structure modeling and experiments, researchers uncovered the molecular features that help bat coronaviruses infect mink and identified a single mutation that could enhance their ability to infect human cells.",
+    "journal": "Nature Communications"
+  },
+  {
+    "id": "c03a6e7b58cbf645",
+    "title": "Issue Information",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76054?af=R",
+    "content": "",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "d5ab862dd358ff77",
+    "title": "Hypoxia\u2010Tolerant Supramolecular Nanomicelles for Pyroptosis\u2010Enhanced NIR\u2010II Phototheranostics (Adv. Mater. 71/2026)",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76049?af=R",
+    "content": "Hypoxia\u2010Tolerant NIR\u2010II Cancer Phototheranostics\nYuqi Tang, Quan Li, and co\u2010workers develop hypoxia\u2010tolerant supramolecular nanomicelles through molecular conformation engineering, integrating NIR\u2010II fluorescence imaging, Type I photodynamic therapy, and efficient photothermal therapy. Photoactivation induces immunogenic pyroptosis and systemic antitumor immunity, suppressing primary and distant tumors. This work offers a promising strategy for precision cancer phototheranostics. More details can be found in the Research Article (DOI: 10.1002/adma.75395).",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "ad96bca604275c65",
+    "title": "Direct Visualization of Polarity\u2010Driven Carrier Redistribution in Two\u2010Dimensional In/CdS (Adv. Mater. 71/2026)",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76050?af=R",
+    "content": "Direct Visualization of Polarity\u2010Driven Carrier Redistribution\nThis cover illustrates intrinsic polarization\u2010driven charge separation in 2D In/CdS crystals. Electrons and holes accumulate on opposite polar surfaces, as visualized by Kelvin probe force microscopy, enabling selective redox reactions and enhanced photocatalytic hydrogen evolution. More details can be found in the Research Article by Panwang Zhou, Jin\u2010Hui Zhong, and co\u2010workers (DOI: 10.1002/adma.75696).",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "0bd4d0cd95e26a91",
+    "title": "Sub\u2010nm2 Ferroelectric Domains via Charged 180\u00b0 Walls in ZrO2 (Adv. Mater. 71/2026)",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76051?af=R",
+    "content": "Nanoelectronics\nFerroelectric ZrO2 thin films host closely spaced charged 180\u00b0 domain walls that vertically compress polar domains beyond their lateral half\u2010unit\u2010cell limit. These head\u2010to\u2010head and tail\u2010to\u2010tail walls show distinct bulk\u2010like structures, natural oxygen\u2010mediated stabilization, and highly asymmetric mobility, highlighting new possibilities for domain\u2010wall\u2010based nanoelectronics devices. More details can be found in the Research Article by Nashrah Afroze, Rohan Mishra, Jun Hee Lee, Asif Khan, and co\u2010workers (DOI: 10.1002/adma.75144).",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "38b67174ed8eae75",
+    "title": "Remote\u2010Controlled Genetic Circuits: Light, Ultrasound, and Magnetic Fields for Programmable Gene Regulation (Adv. Mater. 71/2026)",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76052?af=R",
+    "content": "Remote\u2010Controlled Genetic Circuits\nThe cover depicts a music box playing a genetic symphony. Light, ultrasound, and magnetic fields orchestrate engineered gene circuits, turning physical signals into gene expression and programmable cellular functions. More details can be found in the Review by Xin Li, Xiuyun Liu, Zhiyuan Shi, and co\u2010workers (DOI: 10.1002/adma.75338).",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "fc967c75c8fe707a",
+    "title": "Over 95% Optical Reflectance From Structurally Modulated All\u2010Biopolymer Multilayers (Adv. Mater. 71/2026)",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.76053?af=R",
+    "content": "All\u2010Biopolymer Multilayers\nInspired by the brilliant structural colors of jewel beetles, this work creates highly reflective multilayers from plant\u2010derived cellulose nanofibers and pectin. Alternating dense and porous layers enable over 97% visible\u2010light reflectance, opening new possibilities for sustainable photonics. More details can be found in the Research Article by Takaaki Kasuga and co\u2010workers (DOI: 10.1002/adma.75473).",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "54f9fb20f81af347",
+    "title": "Remote\u2010Controlled Genetic Circuits: Light, Ultrasound, and Magnetic Fields for Programmable Gene Regulation",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75338?af=R",
+    "content": "Remote\u2010controlled genetic circuits integrate light, ultrasound, and magnetic fields with physical transduction, biological sensing, signal processing, and genetic effectors. This Review distinguishes core genetic circuits from enabling delivery platforms, compares design principles across modalities, and proposes an end\u2010to\u2010end codesign and reporting framework for developing programmable, quantitatively benchmarked, and translationally robust remote gene\u2010regulation systems.\n\n\n\n\n\n\n\n\nABSTRACT\nRemote\u2010controlled genetic circuits use externally applied physical signals to regulate gene expression and cellular functions with spatial and temporal precision. Light, ultrasound, and magnetic fields provide complementary advantages in controllability, tissue accessibility, and biological compatibility, but their performance depends on both physical\u2010field propagation and efficient conversion of external energy into intracellular signals and predictable gene\u2010regulatory outputs. This review presents a unified framework of physical transduction, biological sensors, signal processors, and genetic effectors for comparing prokaryotic and eukaryotic systems. Core genetic circuits are distinguished from delivery and auxiliary platforms that support cargo release, cellular uptake, or energy conversion without directly regulating genes. Representative systems are compared by circuit architecture, transduction mechanism, stimulus parameters, dynamic range, basal leakage, response kinetics, reversibility, in vivo actuation, delivery requirements, and safety. The evolution from inducible switches toward multi\u2010input logic, tunable regulation, genetic memory, and feedback control is discussed. An end\u2010to\u2010end codesign workflow and modality\u2010specific reporting framework are proposed to integrate physical inputs, transducers, genetic circuits, delivery strategies, and stimulation devices. Quantitative benchmarking and standardized safety evaluation are essential for advancing these systems toward predictable and clinically translatable therapeutic platforms.",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "d698f567efbcd481",
+    "title": "Sub\u2010nm2 Ferroelectric Domains via Charged 180\u00b0 Walls in ZrO2",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75144?af=R",
+    "content": "Ferroelectric ZrO2${\\rm ZrO}_2$ thin films host closely spaced charged 180\u2218$^{\\circ }$ domain walls that vertically compress polar domains beyond their lateral half\u2010unit\u2010cell limit. These head\u2010to\u2010head and tail\u2010to\u2010tail walls show distinct bulk\u2010like structures, natural oxygen\u2010mediated stabilization, and highly asymmetric mobility, highlighting new possibilities for domain\u2010wall\u2010based nanoelectronic devices.\n\n\n\n\n\n\n\n\nABSTRACT\nFlat phonon bands in fluorite ferroelectrics (HfO2${\\rm HfO}_2$ or ZrO2${\\rm ZrO}_2$) shrink polar domains laterally to an irreducible half\u2010unit\u2010cell width (\u223c$\\sim$0.27 nm) within which the vertical arrangement of dipoles is expected to remain uniform. Here, we report on the direct observation of nonuniform and nearly discrete vertical arrangements of dipoles in ZrO2${\\rm ZrO}_2$ thin films consisting of closely spaced head\u2010to\u2010head (HH) and tail\u2010to\u2010tail (TT) charged 180\u2218$^{\\circ }$ walls, each exhibiting a distinct bulk\u2010like structure. These charged domain walls (CDWs) further compress the irreducibly narrow, laterally stacked domains vertically to a thickness of \u223c$\\sim$1\u20132.75 nm, yielding in\u2010plane domains with sub\u2010nm2${\\rm nm}^2$ footprints\u2014among the smallest ever reported for any ferroelectric material. The HH and TT walls form due to their flat longitudinal optical (LO) polar bands, and the former are electrostatically stabilized by bound\u2010charge compensation via interstitial oxygen atoms, which act as natural structural defects at the HH walls. Moreover, these walls are predicted to be conducting and to exhibit ultralow propagation barriers, with HH walls (1.6 meV) being far more mobile than TT walls (22.3 meV), indicating strong potential for low\u2010voltage, domain\u2010wall\u2010based\u00a0nanoelectronics.",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "847dbd98eaf1de4a",
+    "title": "Dual Twisted Interfaces Enable Tunable Second Harmonic Generation in Chemical Vapor Deposition Grown Trilayer MoS2",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75387?af=R",
+    "content": "A nucleation\u2010reconfigured chemical vapor deposition (CVD) strategy is developed to synthesize twisted trilayer MoS2 with dual twisted interfaces across all nine distinct stacking configurations. Systematic second harmonic generation (SHG) studies reveal that the two independent interfaces cooperatively govern the nonlinear optical response. This work provides a material platform for investigating multi\u2010interface twisted coupling and its applications in nonlinear optical engineering.\n\n\n\n\n\n\n\n\nABSTRACT\nTwisted bilayer transition metal dichalcogenides, governed by a single twisted interface, offer a versatile platform for manipulating interlayer coupling and emergent optical behavior. However, despite extensive studies on single twisted interface systems, how multi\u2010interface twisted stacking influences nonlinear optical behavior remains unclear. Here, we address this gap by systematically investigating the nonlinear optical performance of chemical vapor deposition (CVD) grown twisted trilayer MoS2 (TT\u2010MoS2) with multi\u2010interface twisted stacking. We fabricate all nine distinct trilayer MoS2 configurations by CVD. Raman and photoluminescence show that twisted interfaces modulate interlayer coupling, giving rise to stacking\u2010dependent phonon and excitonic responses. Atomic\u2010resolution scanning, transmission electron microscopy, and selected area electron diffraction confirm dual twisted interfaces and a supermoir\u00e9 lattice. Guided by these structural insights, we examine the second harmonic generation (SHG) response across all nine trilayer configurations. Extending the coherent SH field superposition model to a trilayer system with two independent twisted interfaces, we develop a framework that describes how the dual interfaces govern the SHG intensity and polarization orientation across stacking configurations. Our findings establish TT\u2010MoS2 as a versatile nonlinear platform and open new avenues for understanding and exploiting multi\u2010interface twisted coupling to engineer nonlinear optical responses in van der Waals materials.",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "907588e0f5625262",
+    "title": "Hypoxia\u2010Tolerant Supramolecular Nanomicelles for Pyroptosis\u2010Enhanced NIR\u2010II Phototheranostics",
+    "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75395?af=R",
+    "content": "Supramolecular nanomicelles TBBP NPs integrate second near\u2010infrared fluorescence imaging, efficient Type I superoxide generation, and high photothermal conversion efficiency for hypoxia\u2010tolerant phototheranostics. Synergistic phototherapy triggers caspase\u20103/GSDME\u2010mediated immunogenic pyroptosis, thereby activating systemic antitumor immunity and eliciting a pronounced abscopal effect against distant tumors.\n\n\n\n\n\n\n\n\nABSTRACT\nTumor hypoxia, limited solid\u2010tumor imaging, and insufficient systemic antitumor immunity remain major challenges to effective cancer phototheranostics. Here, a molecular conformation engineering strategy is developed to construct TBBP, which features a strengthened electron donor, a moderately twisted conformation, extended \u03c0\u2010conjugation, and a robust molecular skeleton free of labile olefinic \u03c0\u2010bridges. TBBP exhibits excellent photostability, broadband second near\u2010infrared (1000\u20131600\u00a0nm) emission, and efficient photothermal conversion (42.17%). Supramolecular assembly with DSPE\u2010PEG2000 affords stable TBBP nanomicelles, TBBP NPs, that selectively generate superoxide radicals (O2\u2212\u2022) and retain potent Type I photodynamic therapy (PDT) activity under hypoxia. Photoactivated TBBP NPs further induce mitochondrial dysfunction and caspase\u20103/GSDME\u2010mediated immunogenic pyroptosis, promoting dendritic cell maturation and CD8+ T cell infiltration. In a bilateral 4T1 tumor model, TBBP NPs enable high\u2010contrast second near\u2010infrared (NIR\u2010II) imaging, while synergistic Type I PDT and photothermal therapy elicit systemic antitumor immunity, achieving 92.0% primary tumor inhibition and 47.7% distant tumor inhibition. This work establishes a molecular conformation engineering strategy and extends its functionality through supramolecular assembly, synergistically integrating NIR\u2010II imaging, hypoxia\u2010tolerant Type I phototherapy, and photoimmunotherapy, thereby providing a generalizable molecular design principle for the development of next\u2010generation multifunctional organic phototheranostic agents.",
+    "journal": "Wiley: Advanced Materials: Table of Contents"
+  },
+  {
+    "id": "119c7ed1345835eb",
+    "title": "Hydrogen\u2010Bonding Isoindigo\u2010Based Covalent Organic Frameworks for O2\u2010Tolerant Electrochemical CO2 Capture",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1002/anie.5974856?af=R",
+    "content": "We report an isoindigo\u2010based covalent organic framework (COF) that leverages intramolecular hydrogen\u2010bonding interactions to achieve O2\u2010tolerant electrochemically mediated CO2 capture. Stable, reversible electrochemical CO2 capture and release is demonstrated under 5% O2 and 10% CO2.\n\n\n\n\n\n\n\n\nABSTRACT\nNearly all solid\u2010state sorbents for electrochemically mediated CO2 capture degrade in the presence of O2, limiting their use in industrial carbon capture applications. While hydrogen\u2010bonding redox carriers such as isoindigo molecules have shown promising O2 stability in flow\u2010based devices, synthetic challenges stemming from poor monomer solubility have prevented their integration into extended porous materials. In this study, we report the first example of an isoindigo\u2010based covalent organic framework (COF) with free lactam N\u2013H groups. To preserve the intramolecular hydrogen\u2010bond stabilization that is essential for strong CO2 binding while maintaining high solubility during COF synthesis, tert\u2010butyloxycarbonyl (Boc) groups were used to reversibly mask the isoindigo lactam N\u2013H sites. Robust CO2 capture performance under aerobic conditions (5% O2 and 10% CO2) was observed, with both CO2 release/capture and Coulombic efficiencies exceeding 90% over 15 cycles and \u223c60\u00a0h of operation. Together, these results reaffirm hydrogen\u2010bonding interactions as a key design principle for coupling strong CO2 binding with high O2 stability. More broadly, this work highlights the importance of expanding beyond traditional redox carrier designs for advancing solid\u2010state electrochemical CO2 capture.",
+    "journal": "Wiley: Angewandte Chemie International Edition: Table of Contents"
   }
 ]
